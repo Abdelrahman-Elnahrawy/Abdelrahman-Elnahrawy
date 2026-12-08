@@ -1,46 +1,29 @@
-# 🏛️ The Great Archive of Abdelrahman Elnahrawy
-**Embedded Systems Magic | Firmware Sorcerer | Hardware Guardian**
+# Abdelrahman Elnahrawy
 
-![Status](https://img.shields.io/badge/Status-Secured_by_Ancient_Runes-blueviolet?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Off--Limits_Scroll-blue?style=for-the-badge&logo=ghost)
+Embedded software and hardware engineer, Cairo, Egypt. I write bare-metal C and FreeRTOS firmware for ARM Cortex-M and ESP32/ESP8266, and I carry the board from schematic to bench bring-up.
 
-Welcome, traveler, to the digital vault. You are currently standing at the intersection of **Low-Level Logic** and **Hardware Mastery**. Here, I turn silicon into intelligence and coffee into compiled code.
+## Selected work
 
----
+**[Home_Control](https://github.com/Abdelrahman-Elnahrawy/Home_Control)** — home control and monitoring firmware deployed as a 13-node ESP8266/ESP32 fleet publishing over MQTT.
+Decision: mutual TLS through BearSSL with certificate fingerprint pinning, plus a captive portal so a node that loses its network recovers itself; OTA images are ECDSA-signed and served over HTTPS.
+Proves: 13 nodes on one broker, with no plaintext link anywhere in the path.
 
-## 📜 THE SCROLL OF KNOWLEDGE (Tech Stack)
+**PIC/AVR dispenser firmware** — three dispenser products shipped on PIC and AVR, including RTC/EEPROM handling and an XC8 configuration layer.
+Decision: the I2C driver runs in interrupt context instead of blocking, so the control loop keeps executing while the bus clocks.
+Proves: a 462-line ISR-driven I2C driver, in products that shipped three times.
 
-### 🔮 The "Bare Metal" Spells (Embedded)
-* **Architectures:** AVR (ATmega), ARM Cortex-M, PIC (Microchip).
-* **Languages:** Embedded C, C++, Assembly (x86).
-* **Real-Time:** RTOS (FreeRTOS) & Bare-Metal Scheduling.
-* **Tools:** MPLAB X, Atmel Studio, Keil, STM32Cube.
+**FOC + SVPWM motor drive, Tiva C (Cortex-M4)** — closed-loop field-oriented control with current and position sensing, running on FreeRTOS.
+Decision: the control law was validated in MATLAB/Simulink before it touched hardware, so bring-up was about the inverter and not about the maths.
+Proves: a 469-net, 2-layer inverter board in KiCad and Eagle, brought up on the bench with a logic analyser and oscilloscope.
 
-### ⚡ The "Circuitry" Runes (Hardware)
-* **EDA Tools:** KiCad, Autodesk EAGLE, Proteus, CircuitMaker.
-* **Skills:** Multi-layer PCB Design, Schematic Capture, Signal Integrity.
+## Stack
+Firmware: C, ARM Cortex-M0+/M4, FreeRTOS (including a custom EDF scheduler fork with PendSV/SysTick handling and MSP/PSP separation), ESP-IDF, PlatformIO, register-level peripheral work, MQTT/S, TLS, OTA.
+Hardware: KiCad, Eagle, schematic capture through board bring-up, logic analyser, oscilloscope, PWM and sensor integration, closed-loop stepper with encoder feedback.
+Tooling: Python (PyQt6, 3.5k-line desktop application), Git, GNU Make, Keil, STM32Cube, TivaWare. Yocto and Rust in progress.
 
----
+## Currently
+Senior Embedded Systems Instructor at AMIT Learning, where I authored a 111-hour IoT diploma covering bare-metal C, Cortex-M drivers, RTOS mechanics, linker scripts and edge security.
+Learning in the open: TinyML and edge inference on microcontrollers, Rust basics, Yocto. None of these are shipped work yet. Open to remote embedded and edge-AI roles.
 
-## 🛑 THE MASTER SCROLL LICENSE (Profile Rules)
-
-By browsing this profile, you agree to the following:
-
-1. **NO CTRL+C WITHOUT PERMISSION:** You may look at the code, but if you steal a project and claim it as your own, your `main()` function will forever return `error 404`and your coffee will always be lukewarm.
-2. **THE RECRUITER'S OATH:** If you like what you see and want to hire me, you must reach out through the official [LinkedIn](https://www.linkedin.com/in/abdelrahman-elnahrawy-eng) portal.
-3. **RESPECT THE CRAFT:** These projects are the result of many sleepless nights and countless cups of coffee. Use the knowledge, but respect the source.
-
----
-
-## 📬 SUMMON THE AUTHOR
-If you wish to discuss a project, offer a quest (job), or send caffeine:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-elnahrawy-eng)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdelrahman-Elnahrawy)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelrahman.elnahrawy.eng@gmail.com)
-
----
-
-> "Hardware is where the magic happens. Software is the incantation that makes it move."
-
-**STAY HANDS-OFF, MORTAL. (Unless you're hiring.)**
+## Contact
+[abdelrahman.elnahrawy.eng@gmail.com](mailto:abdelrahman.elnahrawy.eng@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-elnahrawy-eng) · [abdelrahman-elnahrawy.github.io](https://abdelrahman-elnahrawy.github.io)

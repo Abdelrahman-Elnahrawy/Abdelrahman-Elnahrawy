@@ -22,8 +22,9 @@ Hardware: KiCad, Eagle, schematic capture through board bring-up, logic analyser
 Tooling: Python (PyQt6, 3.5k-line desktop application), Git, GNU Make, Keil, STM32Cube, TivaWare. Yocto and Rust in progress.
 
 ## Currently
-Senior Embedded Systems Instructor at AMIT Learning, where I authored a 111-hour IoT diploma covering bare-metal C, Cortex-M drivers, RTOS mechanics, linker scripts and edge security.
-Learning in the open: TinyML and edge inference on microcontrollers, Rust basics, Yocto. None of these are shipped work yet. Open to remote embedded and edge-AI roles.
+Available for remote embedded and edge-AI roles since December 2026. Previously Senior Embedded Systems Instructor at AMIT Learning, where I authored a 111-hour IoT diploma covering bare-metal C, Cortex-M drivers, RTOS mechanics, linker scripts and edge security.
+
+Building in the open: an e-paper smart bookmark — SPI display driver and power budget on ESP32, PlatformIO. Learning: TinyML and edge inference on microcontrollers, Rust basics, Yocto. None of these are shipped work yet.
 
 ## Contact
 [abdelrahman.elnahrawy.eng@gmail.com](mailto:abdelrahman.elnahrawy.eng@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-elnahrawy-eng) · [abdelrahman-elnahrawy.github.io](https://abdelrahman-elnahrawy.github.io)
